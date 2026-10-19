@@ -18,7 +18,6 @@
 *.old
 
 # File generati da LaTeX Workshop
-*.pdf
 *.xd
 *.dvi
 
