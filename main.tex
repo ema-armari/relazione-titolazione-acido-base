@@ -4,6 +4,38 @@
 \usepackage[italian]{babel}
 \usepackage[T1]{fontenc}
 
+\usepackage{titling}
+
+\pretitle{%
+  \vspace*{-2cm}
+  \begin{center}
+  \LARGE\bfseries
+}
+\posttitle{%
+  \par
+  \end{center}
+  \vskip 1em
+}
+
+% Autore e data normali
+\preauthor{%
+  \begin{center}
+  \large
+}
+\postauthor{%
+  \par
+  \end{center}
+}
+
+\predate{%
+  \begin{center}
+  \large
+}
+\postdate{%
+  \par
+  \end{center}
+}
+
 \usepackage[top=2.7cm, bottom=2.7cm, left=2.7cm, right=2.7cm]{geometry}
 
 \usepackage{amsmath, amssymb}
@@ -14,7 +46,7 @@
 \usepackage[hidelinks]{hyperref}
 
 \usepackage{setspace}
-\setstretch{1.55}
+\setstretch{1.50}
 
 \usepackage{parskip}
 
@@ -32,7 +64,7 @@
 
 \section{Aspetti teorici}
 
-La sperimentazione condotta trova fondamento in principi teorici che attraversano la chimica generale, analitica e fisica. Al fine di comprendere quanto svolto, si ripercorrono i concetti fondamentali associati, dalla natura della materia alla struttura atomica, ai legami chimici, alle soluzioni, agli equilibri acido-base, fino ai principi della chimica analitica e quantitativa, tutti argomenti direttamente o indirettamente coinvolti nella titolazione di un acido forte con una base forte mediante l'utilizzo di un indicatore a colore.
+La sperimentazione condotta trova fondamento in principi teorici che attraversano la chimica generale, analitica e fisica. Al fine di comprendere quanto svolto, si ripercorrono i concetti fondamentali associati, dalla natura della materia alla struttura atomica, ai legami chimici, alle soluzioni, agli equilibri acido-base, fino ai principi della chimica analitica e quantitativa, tutti argomenti direttamente o indirettamente coinvolti nella titolazione di un acido forte con una base forte mediante l'utilizzo di un indicatore.
 
 Innanzitutto, in chimica (quella branca delle scienze naturali che si interessa allo studio della costituzione, delle proprietà della materia e delle trasformazioni di essa \cite{valitutti2023}) la materia può essere distinta in sostanze pure e miscugli. Le sostanze pure sono sistemi costituiti da un solo individuo chimico, classificate come semplici o composte; i composti hanno composizione ben definita e costante. Quando si mischiano più sostanze si ottiene un miscuglio o miscela, sistema costituito da più sostanze pure che può essere fisicamente omogeneo o eterogeneo. Un miscuglio fisicamente omogeneo, nel quale si distingue una sola fase (porzione di materia con proprietà intensive uniformi), è detto soluzione, in cui il componente disperso ha dimensioni inferiori ad 1~nm. Il componente presente in quantità minore è il soluto, l'altro il solvente \cite{valitutti2023}. Nell'esperimento in analisi, la soluzione da titolare è HCl disciolto in acqua distillata e il titolante è una soluzione di NaOH in acqua, a cui si aggiunge la fenolftaleina presente in tracce ($10^{-7} - 10^{-6}$~mol~L$^{-1}$) affinché il suo consumo di titolante sia trascurabile \cite{kahlert2016}.
 
