@@ -1,0 +1,87 @@
+import numpy as np
+import matplotlib.pyplot as plt
+from matplotlib.patches import Ellipse
+
+Kw = 1e-14
+
+def solve_acid_H(C, Ka):
+    coeffs = [1, Ka, -(Kw + Ka * C), -Kw * Ka]
+    roots = np.roots(coeffs)
+    real_roots = roots[np.isreal(roots)].real
+    positive_roots = real_roots[real_roots > 0]
+    return positive_roots[0] if len(positive_roots) > 0 else np.sqrt(Kw)
+
+def solve_base_OH(C, Kb):
+    coeffs = [1, Kb, -(Kw + Kb * C), -Kw * Kb]
+    roots = np.roots(coeffs)
+    real_roots = roots[np.isreal(roots)].real
+    positive_roots = real_roots[real_roots > 0]
+    return positive_roots[0] if len(positive_roots) > 0 else np.sqrt(Kw)
+
+pC = np.linspace(0, 10, 500)
+C = 10**(-pC)
+
+fig, ax = plt.subplots(figsize=(10, 8))
+
+# acidi (curve rosse)
+pH_strong_acid = pC.copy()
+ax.plot(pC, pH_strong_acid, 'r-', linewidth=3)
+
+pKa_values = [2, 4, 6, 8, 10, 12]
+colors_red = ['#cc3333', '#dd4444', '#ee6666', '#ee8888', '#f0aaaa', '#f2cccc']
+
+for i, pKa in enumerate(pKa_values):
+    Ka = 10**(-pKa)
+    pH_values = [-np.log10(solve_acid_H(c, Ka)) for c in C]
+    ax.plot(pC, pH_values, '-', color=colors_red[i], linewidth=1.5)
+
+pH_weak_acid_15 = np.full_like(pC, 7.0)
+ax.plot(pC, pH_weak_acid_15, 'r--', linewidth=1.5)
+
+# basi (curve blu)
+pH_strong_base = 14 - pC
+ax.plot(pC, pH_strong_base, 'b-', linewidth=3)
+
+pKb_values = [2, 4, 6, 8, 10, 12]
+colors_blue = ['#3366cc', '#4477dd', '#6699ee', '#88aaee', '#aaccf0', '#ccddf2']
+
+for i, pKb in enumerate(pKb_values):
+    Kb = 10**(-pKb)
+    pH_values = [14 + np.log10(solve_base_OH(c, Kb)) for c in C]
+    ax.plot(pC, pH_values, '-', color=colors_blue[i], linewidth=1.5)
+
+pH_weak_base_15 = np.full_like(pC, 7.0)
+ax.plot(pC, pH_weak_base_15, 'b--', linewidth=1.5)
+
+# linea orizzontale verde a pH = 7
+ax.axhline(y=7, color='green', linewidth=2, alpha=0.7)
+
+# ellisse tratteggiata con asse di simmetria orizzontale a pH = 7
+ellipse = Ellipse(xy=(5, 7.0), width=10, height=1.8,
+                  fill=False, linestyle='--', edgecolor='black', linewidth=1.2)
+ax.add_patch(ellipse)
+
+# numerazione delle curve
+ax.text(0.3, 13.8, '1', fontsize=9, color='blue', fontweight='bold')
+for i in range(6):
+    ax.text(0.3, 13.5 - i * 0.9, str(i + 2), fontsize=9, color=colors_blue[i], fontweight='bold')
+
+ax.text(0.3, 0.2, '1', fontsize=9, color='red', fontweight='bold')
+for i in range(6):
+    ax.text(0.3, 0.5 + i * 0.9, str(i + 2), fontsize=9, color=colors_red[i], fontweight='bold')
+
+ax.text(0.3, 6.9, '7', fontsize=9, color='red', fontweight='bold')
+ax.text(0.3, 7.1, '7', fontsize=9, color='blue', fontweight='bold')
+
+# formattazione
+ax.set_xlabel('pC', fontsize=14)
+ax.set_ylabel('pH', fontsize=14)
+ax.set_xlim(0, 10)
+ax.set_ylim(0, 14)
+ax.set_xticks(range(0, 11, 2))
+ax.set_yticks(range(0, 15, 2))
+ax.grid(True, alpha=0.4)
+ax.set_title('Andamento del pH in funzione di pC\nper acidi e basi di diversa forza', fontsize=13)
+
+plt.tight_layout()
+plt.show()

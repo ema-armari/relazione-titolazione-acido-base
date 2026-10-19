@@ -1,0 +1,37 @@
+# File temporanei LaTeX
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex.gz(busy)
+
+# File di backup
+*.bak
+*.backup
+*.old
+
+# File generati da LaTeX Workshop
+*.pdf
+*.xd
+*.dvi
+
+# File di sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+*.swp
+*.swo
+*~
+
+# Cartella delle figure (non sincronizzata)
+figures/
