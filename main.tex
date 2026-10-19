@@ -94,11 +94,33 @@ Una proprietà fondamentale è che la costante di equilibrio dipende esclusivame
 
 Per classificare dunque il comportamento acido-base delle specie coinvolte, si fa riferimento al modello di Brønsted-Lowry (1923), secondo cui un acido cede un protone e una base lo riceve, e la reazione genera una coppia coniugata acido-base (accoppiata acido-base che differiscono unicamente per un protone). Le sostanze anfotere (dette anche anfiprotiche, come l'acqua) possono comportarsi sia da acido che da base. Lewis generalizza ulteriormente: acido è chi accetta una coppia di elettroni, base chi la cede \cite{bertini2018}. Le costanti di dissociazione sono $K_a = [\text{H}_3\text{O}^+][\text{A}^-]/[\text{HA}]$ e $K_b = [\text{OH}^-][\text{HB}^+]/[\text{B}]$, con $K_a \cdot K_b = K_w$ per ogni coppia coniugata. Acidi e basi forti ($K > 1$) si dissociano quantitativamente; per HCl: $[\text{H}_3\text{O}^+] = C_{\text{HA}}$; per NaOH: $[\text{OH}^-] = C_B$ \cite{bertini2018}. L'effetto livellante dell'acqua fa sì che $\text{H}_3\text{O}^+$ sia l'acido più forte possibile e OH$^-$ la base più forte possibile in soluzione acquosa: ciò implica che nella titolazione di HCl con NaOH entrambe le specie sono completamente dissociate, e la reazione netta coinvolge direttamente $\text{H}_3\text{O}^+$ e OH$^-$ \cite{bertini2018}. L'acidità o la basicità di una soluzione viene convenzionalmente espressa con il pH, definito da Sørensen (1909) come $\text{pH} = -\log_{10}[\text{H}_3\text{O}^+]$ (operativamente $-\log a_{\text{H}^+}$). Conseguentemente, una soluzione è detta neutra a pH 7, acida a pH $<$ 7, e basica a pH $>$ 7 \cite{skoog2014}. Attorno a tale definizione viene costruita una scala che va da pH 0 (acidità) a pH 14 (basicità), a 25~\textdegree C. 
 
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.75\textwidth]{figures/grafico andamento del pH in funzione di pC.png}
+    \caption{Andamento del pH e del pOH in funzione del pC (cologaritmo della concentrazione) per acidi e basi forti (curve rosse e blu) e deboli (curve numerate). La zona ellittica indica la regione in cui è necessario risolvere l'equazione cubica completa tenendo conto dell'autoprotolisi dell'acqua.}
+    \label{fig:ph-pc}
+\end{figure}
+
+
 La relazione di Henderson-Hasselbalch, $\text{pH} = pK_a - \log([\text{HA}]/[\text{A}^-])$, descrive le soluzioni tampone (soluzioni con una coppia coniugata in grado di resistere a variazioni di pH causate dall'aggiunta di piccole quantità di acidi o basi forti o da variazioni di volume), efficaci nell'intervallo $\text{pH} = pK_a \pm 1$ \cite{bertini2018}. Sebbene nella titolazione di acido forte con base forte non si formino tamponi, il concetto è rilevante per le titolazioni in generale in quanto torna utile ad esempio per la calibrazione del pH-metro (strumento che misura il pH quantificando la differenza di potenziale elettrico tra due elettrodi immersi in una soluzione, convertendola successivamente in un valore di pH, utile per le titolazioni potenziometriche) con soluzioni tampone a pH 4, 7 e 10 \cite{jennings2010}.
 
 Tutti i concetti esposti finora convergono nel principio operativo della titolazione acido-base, una metodologia di analisi chimica quantitativa che consiste nell'aggiunta progressiva di una soluzione a concentrazione nota (titolante) a una soluzione a concentrazione incognita fino al completamento della reazione, al fine di determinare la concentrazione originaria dell'analita \cite{jennings2010, kahlert2016}. Il punto di equivalenza è definito dalla condizione stechiometrica esatta (le quantità stechiometriche dei due reagenti si equivalgono); il punto finale è la sua stima sperimentale, con un'incertezza che include errori sistematici e casuali. L'errore di titolazione è infatti definito come la differenza tra volume al punto finale e volume al punto di equivalenza \cite{kahlert2016}. I metodi classici (titolazione volumetrica, gravimetria, coulometria) sono metodi primari, ovvero che non necessitano calibrazione, fornendo precisione e accuratezza a concentrazioni tra $10^{-3}$ e 1~mol~L$^{-1}$ \cite{kahlert2016}. Per HCl con NaOH al punto equivalente vale $\{V \cdot C_M\}_{\text{acido}} = \{V \cdot C_M\}_{\text{base}}$, da cui $C_{\text{acido}} = V_{\text{base}} \cdot C_{\text{base}} / V_{\text{acido}}$ \cite{bertini2018}. Il pH al punto di equivalenza per la presente esperienza di laboratorio è 7,00 poiché né Na$^+$ né Cl$^-$ danno origine a idrolisi apprezzabile (essa sarebbe neutra, per cui permane il pH dell'acqua, che è appunto 7 a 25~\textdegree C) \cite{valitutti2023}. La curva di titolazione, ottenuta riportando il pH in funzione del volume di titolante aggiunto, ha una forma detta sigmoide che presenta un flesso centrale (matematicamente definito come il punto in cui la curva inverte la sua concavità e la derivata seconda, derivata della derivata prima di una funzione, cambia segno; la derivata è definita come il tasso di variazione istantanea di una funzione, geometricamente pari alla pendenza della retta tangente in un punto) in corrispondenza del punto di equivalenza \cite{jennings2010}.
 
 Per individuare sperimentalmente tale punto, si impiega un indicatore acido-base a colore, ovvero un acido o una base debole la cui forma ionica ha colore diverso dalla forma neutra (secondo la definizione di Kolthoff) \cite{kahlert2016}. Per la coppia HI/I$^-$, l'equilibrio $\text{HI} + \text{H}_2\text{O} \rightleftharpoons \text{I}^- + \text{H}_3\text{O}^+$ ha costante $K_I$; l'intervallo di transizione è quindi definito come $\text{pH} = pK_I \pm 1$ \cite{kahlert2016}. La fenolftaleina, indicatore utilizzato nella presente sperimentazione, ha intervallo di transizione 8,2--10,0 (8,0--10,0 secondo Kahlert; 8,2--10,0 il valore comunemente riportato e adottato nel presente lavoro). Essa è quindi incolore in forma acida e viola in forma basica \cite{kahlert2016}. Il suo viraggio, appunto il suo cambiamento di colore, è dovuto alla doppia deprotonazione della forma latonica (struttura ciclica neutra della molecola) incolore, che genera un dianione viola con risonanza estesa. Quest'ultimo fattore rappresenta la delocalizzazione degli elettroni $\pi$ su una vasta rete di atomi, che permette alla molecola di assorbire la luce visibile e apparire colorata. Il $pK_a$ intrinseco $\approx$ 9,4 lo rende ideale per titolazioni acido forte--base forte, poiché il brusco salto di pH al punto di equivalenza attraversa interamente il suo intervallo di viraggio \cite{kuwabara1998}. L'indicatore può essere anche tra l'altro incapsulato in matrici sol-gel per sensori ottici riutilizzabili \cite{elnahhal2001}, e il principio è stato adattato a dispositivi microfluidici su carta ($\mu$PAD) \cite{karita2014}. In ottica di chimica sostenibile, pigmenti naturali (come antocianine) possono costituire alternative biodegradabili \cite{nag2023}. 
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.9\textwidth]{figures/tabella_indicatori.png}
+    \caption{Intervalli di viraggio di comuni indicatori acido-base. La fenolftaleina (evidenziata) copre l'intervallo pH 8,2--10,0, ideale per titolazioni acido forte--base forte.}
+    \label{fig:tabella-indicatori}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{figures/struttura_fenolftaleina.png}
+    \caption{Struttura molecolare della fenolftaleina: a sinistra la forma latonica incolore (ambiente acido), a destra il dianione viola (ambiente basico) con risonanza estesa del sistema $\pi$.}
+    \label{fig:struttura-fenolftaleina}
+\end{figure}
 
 L'errore derivante dall'indicatore (causato dal suo consumo di titolante all'aggiunta) si minimizza con il suo utilizzo in concentrazioni molto ridotte: $10^{-7} - 10^{-6}$~mol~L$^{-1}$ \cite{kahlert2016}. Per una generica titolazione di acido forte con base forte, un errore di titolazione accettabile di $\pm 0{,}1\%$ impone che l'indicatore viri entro un intervallo di pH che cade interamente nel salto di titolazione; la fenolftaleina (8,2--10,0) soddisfa questo requisito poiché il suo intervallo di transizione è compreso nella regione di massima pendenza della curva \cite{kahlert2016, valitutti2023}. La scelta della fenolftaleina per la presente titolazione è dunque teoricamente giustificata dalla corrispondenza tra il suo intervallo di viraggio e la regione di massima pendenza della curva di titolazione (al punto di equivalenza). Nella pratica sperimentale, il rischio di "overshooting" aggiungendo una goccia in eccesso di NaOH è elevato, portando a una sovrastima del volume equivalente. Qualora ciò accadesse, è teoricamente possibile recuperare la titolazione mediante retro-titolazione con CO$_2$ espirata, che genera acido carbonico neutralizzando l'eccesso di base \cite{kim2009}. Modelli matematici basati sulla Henderson-Hasselbalch permettono di retrocalcolare la concentrazione incognita con efficienza $>$ 99\%, disaccoppiando il risultato dall'incertezza visiva del punto di flesso \cite{pierre2019}. La formazione di NaCl durante la titolazione altera il coefficiente di attività medio (fattore di correzione che tiene conto delle interazioni elettrostatiche tra gli ioni in soluzione, legando la concentrazione stechiometrica alla loro attività chimica effettiva quando non è possibile isolare il comportamento dei singoli ioni) dell'acido, giustificando modelli teorici e di calcolo che correggono le concentrazioni in attività \cite{max2000}.
 
@@ -134,6 +156,23 @@ Per lo svolgimento della parte sperimentale sono stati impiegati i seguenti reag
     \item Imbuto.
 \end{itemize}
 
+\begin{figure}[htbp]
+    \centering
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figures/bottiglia della soluzione di NaOH.jpg}
+        \caption{Bottiglia della soluzione titolante di NaOH 0,1~M (ITW Reagents - PanReac AppliChem).}
+        \label{fig:naoh}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figures/flacone di fenolftaleina.png}
+        \caption{Flacone dell'indicatore fenolftaleina, incolore in ambiente acido e viola in ambiente basico.}
+        \label{fig:fenolftaleina}
+    \end{minipage}
+\end{figure}
+
 
 \section{Metodi}
 
@@ -146,13 +185,50 @@ Prima dell'uso, la vetreria è stata sottoposta alla procedura di condizionament
 
 La sperimentazione è stata condotta in un'unica seduta di laboratorio, durante la quale è stata eseguita la titolazione volumetrica.
 
-Inizialmente, la buretta da 50~mL è stata sottoposta alla procedura di avvinamento. Utilizzando un imbuto, sono stati introdotti circa 5--10~mL di soluzione titolante di NaOH 0,1~M. La buretta è stata inclinata e ruotata per bagnare uniformemente le pareti interne, per poi scaricare il liquido di scarto in un becher posizionato sotto il rubinetto. L'operazione è stata ripetuta per tre volte consecutive per garantire l'eliminazione di eventuali residui di acqua distillata. Successivamente, la buretta è stata riempita con la soluzione di NaOH, sempre tramite imbuto, fino a superare la tacca dello zero. È stato poi brevemente aperto il rubinetto per far defluire una piccola quantità di liquido: questa manovra è stata necessaria per eliminare eventuali bolle d'aria rimaste nella punta della buretta, garantendo che l'intero volume successivamente misurato sia effettivamente di liquido e non di aria (il che causerebbe un errore sistematico per eccesso nella lettura). Una volta verificata l'assenza di bolle, è stato annotato il volume iniziale esatto del menisco ($V_{b,\text{iniziale}}$, il volume iniziale della base), che non necessariamente coincideva con lo zero della scala.
+Inizialmente, la buretta da 50~mL è stata sottoposta alla procedura di avvinamento. Utilizzando un imbuto, sono stati introdotti circa 5--10~mL di soluzione titolante di NaOH 0,1~M. La buretta è stata inclinata e ruotata per bagnare uniformemente le pareti interne, per poi scaricare il liquido di scarto in un becher posizionato sotto il rubinetto. L'operazione è stata ripetuta per tre volte consecutive per garantire l'eliminazione di eventuali residui di acqua distillata. Successivamente, la buretta è stata riempita con la soluzione di NaOH, sempre tramite imbuto, fino a superare la tacca dello zero. 
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.45\textwidth]{figures/versamento di NaOH nella buretta tramite imbuto.png}
+    \caption{Fase di riempimento della buretta con la soluzione titolante di NaOH tramite imbuto, dopo la procedura di avvinamento.}
+    \label{fig:riempimento-buretta}
+\end{figure}
+
+È stato poi brevemente aperto il rubinetto per far defluire una piccola quantità di liquido: questa manovra è stata necessaria per eliminare eventuali bolle d'aria rimaste nella punta della buretta, garantendo che l'intero volume successivamente misurato sia effettivamente di liquido e non di aria (il che causerebbe un errore sistematico per eccesso nella lettura). Una volta verificata l'assenza di bolle, è stato annotato il volume iniziale esatto del menisco ($V_{b,\text{iniziale}}$, il volume iniziale della base), che non necessariamente coincideva con lo zero della scala.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.45\textwidth]{figures/manipolazione del rubinetto e punto di inizio della titolazione.png}
+    \caption{Manipolazione del rubinetto della buretta per la lettura del volume iniziale del menisco, con la beuta posizionata sul piedistallo.}
+    \label{fig:rubinetto-inizio}
+\end{figure}
 
 È stato dunque prelevato un volume di 10,0~mL della soluzione incognita di HCl. A tal fine, è stata impiegata una pipetta graduata da 10~mL accoppiata a una propipetta in gomma. Il funzionamento di quest'ultima si basa su tre valvole: la valvola "A", premuta per svuotare la camera d'aria della propipetta prima dell'uso; la valvola "S", premuta per generare una depressione che aspira il liquido nella pipetta fino a superare la tacca indicante il volume desiderato; e la valvola "E", premuta poi per erogare il liquido. Una volta prelevato il volume obiettivo e raggiunto il menisco sulla tacca dei 10,0~mL, la soluzione è stata trasferita in una beuta da 150~mL. Alla soluzione di analita sono state quindi aggiunte due gocce di indicatore fenolftaleina, che in ambiente acido è rimasto incolore (v. Aspetti teorici).
 
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.45\textwidth]{figures/aggiunta di indicatore.png}
+    \caption{Aggiunta di due gocce di indicatore fenolftaleina alla soluzione di HCl nella beuta: la soluzione rimane incolore in ambiente acido.}
+    \label{fig:aggiunta-indicatore}
+\end{figure}
+
 Dopo aver posizionato un foglio di carta sopra il piedistallo della buretta (operazione svolta per massimizzare il contrasto con la soluzione in analisi e facilitare così l'individuazione visiva del punto finale) vi è stata messa sopra la beuta. Si è quindi proceduto all'aggiunta del titolante: agendo sul rubinetto della buretta e agitando continuamente la beuta con movimenti circolari, la soluzione di NaOH è stata così aggiunta gradualmente. Inizialmente, l'aggiunta non ha comportato cambiamenti significativi, se non di volume; tuttavia, poco dopo, la comparsa di fugaci chiazze rosate che scomparivano all'agitazione ha indicato l'approssimarsi del punto di viraggio dell'indicatore. Il punto finale è stato identificato nel momento in cui l'intera soluzione ha assunto una colorazione rosa tenue, intensificatasi fino al viola e persistente nel tempo. A questo punto, l'erogazione è stata interrotta.
 
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.45\textwidth]{figures/primi segni di viola.png}
+    \caption{Comparsa delle prime fugaci chiazze rosate nella beuta durante l'aggiunta del titolante, segnale dell'approssimarsi del punto di viraggio.}
+    \label{fig:primi-segni-viola}
+\end{figure}
+
 Infine, è stato letto e annotato il volume finale del menisco sulla buretta ($V_{b, \text{finale}}$).
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.45\textwidth]{figures/soluzione viola titolata sotto la buretta.jpg}
+    \caption{Soluzione nella beuta al punto finale della titolazione: la colorazione rosa tenue, intensificatasi fino al viola, persiste nel tempo indicando il completamento della reazione.}
+    \label{fig:soluzione-viola}
+\end{figure}
 
 
 \section{Dati, Calcoli e Simulazione}
@@ -318,6 +394,13 @@ A supporto dell'analisi sperimentale, come preannunciato nella sezione degli Asp
 \caption{Dati teorici campionati dalla simulazione CurTiPot}
 \label{tab:simulazione}
 \end{table}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.75\textwidth]{figures/grafico curva di titolazione simulato.png}
+    \caption{Curva di titolazione teorica generata con il freeware CurTiPot: pH in funzione del volume di NaOH aggiunto. Si noti la maggiore densità di punti campionati in prossimità del punto di equivalenza ($V = 13{,}7$~mL, pH 7) per una risoluzione ottimale del flesso centrale. Il gradiente di colore viola rappresenta l'intervallo di viraggio della fenolftaleina (pH 8,2--10,0).}
+    \label{fig:curva-titolazione}
+\end{figure}
 
 
 \section{Conclusioni}
