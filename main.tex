@@ -103,7 +103,7 @@ Per classificare dunque il comportamento acido-base delle specie coinvolte, si f
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.75\textwidth]{figures/grafico andamento del pH in funzione di pC.png}
-    \caption{Andamento del pH e del pOH in funzione del pC (cologaritmo della concentrazione) per acidi e basi forti (curve rosse e blu) e deboli (curve numerate). La zona ellittica indica la regione in cui è necessario risolvere l'equazione cubica completa tenendo conto dell'autoprotolisi dell'acqua.}
+    \caption{Andamento del pH e del pOH in funzione del pC (cologaritmo della concentrazione) per acidi e basi forti (curve rosse e blu) e deboli (curve numerate). La zona ellittica indica la regione in cui è necessario risolvere l'equazione cubica completa tenendo conto dell'autoprotolisi dell'acqua. Grafico realizzato in python.}
     \label{fig:ph-pc}
 \end{figure}
 
@@ -117,21 +117,21 @@ Per individuare sperimentalmente tale punto, si impiega un indicatore acido-base
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.65\textwidth]{figures/diagramma_logC_pH.png}
-    \caption{Diagramma log $C_i$-pH (di Sillén/Hägg) per una soluzione di acido forte (HCl). Le rette a pendenza $-1$ e $+1$ rappresentano rispettivamente le concentrazioni di $\text{H}_3\text{O}^+$ e $\text{OH}^-$, mentre le linee orizzontali indicano la concentrazione analitica dell'acido (linea a, $10^{-2}$ M) e di una soluzione più diluita (linea b, $10^{-3}$ M). I punti di intersezione (A, B, C, D) evidenziano come, per mantenere un errore di titolazione sistematico inferiore allo $\pm 0{,}1\%$, l'indicatore debba virare in un intervallo di pH strettamente compreso tra le intersezioni della retta dell'acido e della base con la linea di concentrazione.}
+    \caption{Diagramma log $C_i$-pH ("di Sillén/Hägg") per una soluzione di acido forte. Le rette a pendenza $-1$ e $+1$ rappresentano rispettivamente le concentrazioni di $\text{H}_3\text{O}^+$ e $\text{OH}^-$, mentre le linee orizzontali indicano la concentrazione analitica dell'acido (linea a, $10^{-2}$ M) e di una soluzione più diluita (linea b, $10^{-3}$ M). I punti di intersezione (A, B, C, D) evidenziano come, per mantenere un errore sistematico di titolazione inferiore allo $\pm 0{,}1\%$, l'indicatore debba virare in un intervallo di pH compreso tra le intersezioni della retta dell'acido e della base con la linea di concentrazione. Tratta da \cite{kahlert2016}.}
     \label{fig:diagramma-logC-pH}
 \end{figure}
 
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.9\textwidth]{figures/tabella_indicatori.png}
-    \caption{Intervalli di viraggio di comuni indicatori acido-base. La fenolftaleina (evidenziata) copre l'intervallo pH 8,2--10,0, ideale per titolazioni acido forte--base forte.}
+    \caption{Intervalli di viraggio di comuni indicatori acido-base. Tratta dal manuale OpenStax (2020) di UPenn.}
     \label{fig:tabella-indicatori}
 \end{figure}
 
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.85\textwidth]{figures/struttura_fenolftaleina.png}
-    \caption{Struttura molecolare della fenolftaleina: a sinistra la forma latonica incolore (ambiente acido), a destra il dianione viola (ambiente basico) con risonanza estesa del sistema $\pi$.}
+    \caption{Struttura molecolare della fenolftaleina: a sinistra la forma latonica incolore (ambiente acido), a destra il dianione viola (ambiente basico). Tratta da \cite{kahlert2016}.}
     \label{fig:struttura-fenolftaleina}
 \end{figure}
 
@@ -174,14 +174,14 @@ Per lo svolgimento della parte sperimentale sono stati impiegati i seguenti reag
     \begin{minipage}{0.32\textwidth}
         \centering
         \includegraphics[width=\linewidth]{figures/bottiglia della soluzione di NaOH.jpg}
-        \caption{Bottiglia della soluzione titolante di NaOH 0,1~M (ITW Reagents - PanReac AppliChem).}
+        \caption{Bottiglia della soluzione titolante di NaOH 0,1~M (ITW Reagents - PanReac AppliChem). Foto di laboratorio.}
         \label{fig:naoh}
     \end{minipage}
     \hfill
     \begin{minipage}{0.32\textwidth}
         \centering
         \includegraphics[width=\linewidth]{figures/flacone di fenolftaleina.png}
-        \caption{Flacone dell'indicatore fenolftaleina, incolore in ambiente acido e viola in ambiente basico.}
+        \caption{Flacone dell'indicatore fenolftaleina, incolore in ambiente acido e viola in ambiente basico. Foto di laboratorio ritagliata.}
         \label{fig:fenolftaleina}
     \end{minipage}
 \end{figure}
@@ -207,14 +207,14 @@ Inizialmente, la buretta da 50~mL è stata sottoposta alla procedura di avviname
     \begin{minipage}{0.32\textwidth}
         \centering
         \includegraphics[width=\linewidth]{figures/versamento di NaOH nella buretta tramite imbuto.png}
-        \caption{Fase di riempimento della buretta con la soluzione titolante di NaOH tramite imbuto, dopo la procedura di avvinamento.}
+        \caption{Fase di riempimento della buretta con la soluzione titolante di NaOH tramite imbuto, dopo la procedura di avvinamento. Foto di laboratorio.}
         \label{fig:riempimento-buretta}
     \end{minipage}
     \hfill
     \begin{minipage}{0.32\textwidth}
         \centering
         \includegraphics[width=\linewidth]{figures/manipolazione del rubinetto e punto di inizio della titolazione.png}
-        \caption{Manipolazione del rubinetto della buretta per la lettura del volume iniziale del menisco, con la beuta posizionata sul piedistallo.}
+        \caption{Manipolazione del rubinetto della buretta. Foto di laboratorio.}
         \label{fig:rubinetto-inizio}
     \end{minipage}
 \end{figure}
@@ -230,21 +230,21 @@ Infine, è stato letto e annotato il volume finale del menisco sulla buretta ($V
     \begin{minipage}{0.30\textwidth}
         \centering
         \includegraphics[width=\linewidth]{figures/aggiunta di indicatore.png}
-        \caption{Aggiunta di due gocce di indicatore fenolftaleina alla soluzione di HCl nella beuta: la soluzione rimane incolore in ambiente acido.}
+        \caption{Aggiunta di due gocce di indicatore fenolftaleina alla soluzione di HCl nella beuta: la soluzione rimane incolore in ambiente acido. Foto di laboratorio.}
         \label{fig:aggiunta-indicatore}
     \end{minipage}
     \hfill
     \begin{minipage}{0.30\textwidth}
         \centering
         \includegraphics[width=\linewidth]{figures/primi segni di viola.png}
-        \caption{Comparsa delle prime fugaci chiazze rosate nella beuta durante l'aggiunta del titolante, segnale dell'approssimarsi del punto di viraggio.}
+        \caption{Momento esatto della comparsa delle prime chiazze rosate nella beuta durante l'aggiunta del titolante. Foto ottenuta da un filmato slowmotion girato in laboratorio.}
         \label{fig:primi-segni-viola}
     \end{minipage}
     \hfill
     \begin{minipage}{0.30\textwidth}
         \centering
         \includegraphics[width=\linewidth]{figures/soluzione viola titolata sotto la buretta.jpg}
-        \caption{Soluzione nella beuta al punto finale della titolazione: la colorazione rosa tenue, intensificatasi fino al viola, persiste nel tempo indicando il completamento della reazione.}
+        \caption{Soluzione nella beuta al punto finale della titolazione: la colorazione rosa tenue, intensificatasi fino al viola, persiste nel tempo indicando il completamento della reazione. Foto di laboratorio.}
         \label{fig:soluzione-viola}
     \end{minipage}
 \end{figure}
@@ -417,7 +417,7 @@ A supporto dell'analisi sperimentale, come preannunciato nella sezione degli Asp
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.8\textwidth]{figures/grafico curva di titolazione simulato.png}
-    \caption{Curva di titolazione realizzata con LibreOffice Calc sulla base dei dati generati con il freeware CurTiPot: pH in funzione del volume di NaOH aggiunto. Il gradiente di colore viola rappresenta l'intervallo di viraggio della fenolftaleina (pH 8,2--10,0).}
+    \caption{Curva di titolazione realizzata con LibreOffice Calc sulla base dei dati generati con il freeware CurTiPot: pH in funzione del volume di NaOH aggiunto. Il gradiente di colore viola rappresenta l'intervallo di viraggio della fenolftaleina.}
     \label{fig:curva-titolazione}
 \end{figure}
 
