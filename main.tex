@@ -44,6 +44,13 @@
 \usepackage{graphicx}
 \usepackage[hidelinks]{hyperref}
 
+\usepackage{float}
+\setcounter{topnumber}{2}
+\setcounter{totalnumber}{4}
+\renewcommand{\topfraction}{0.85}
+\renewcommand{\textfraction}{0.1}
+\renewcommand{\floatpagefraction}{0.75}
+
 \usepackage{setspace}
 \setstretch{1.50}
 
@@ -162,18 +169,18 @@ Per lo svolgimento della parte sperimentale sono stati impiegati i seguenti reag
     \item Imbuto.
 \end{itemize}
 
-\begin{figure}[htbp]
+\begin{figure}[H]
     \centering
-    \begin{minipage}{0.45\textwidth}
+    \begin{minipage}{0.32\textwidth}
         \centering
-        \includegraphics[width=\textwidth]{figures/bottiglia della soluzione di NaOH.jpg}
+        \includegraphics[width=\linewidth]{figures/bottiglia della soluzione di NaOH.jpg}
         \caption{Bottiglia della soluzione titolante di NaOH 0,1~M (ITW Reagents - PanReac AppliChem).}
         \label{fig:naoh}
     \end{minipage}
     \hfill
-    \begin{minipage}{0.45\textwidth}
+    \begin{minipage}{0.32\textwidth}
         \centering
-        \includegraphics[width=\textwidth]{figures/flacone di fenolftaleina.png}
+        \includegraphics[width=\linewidth]{figures/flacone di fenolftaleina.png}
         \caption{Flacone dell'indicatore fenolftaleina, incolore in ambiente acido e viola in ambiente basico.}
         \label{fig:fenolftaleina}
     \end{minipage}
@@ -193,47 +200,53 @@ La sperimentazione è stata condotta in un'unica seduta di laboratorio, durante 
 
 Inizialmente, la buretta da 50~mL è stata sottoposta alla procedura di avvinamento. Utilizzando un imbuto, sono stati introdotti circa 5--10~mL di soluzione titolante di NaOH 0,1~M. La buretta è stata inclinata e ruotata per bagnare uniformemente le pareti interne, per poi scaricare il liquido di scarto in un becher posizionato sotto il rubinetto. L'operazione è stata ripetuta per tre volte consecutive per garantire l'eliminazione di eventuali residui di acqua distillata. Successivamente, la buretta è stata riempita con la soluzione di NaOH, sempre tramite imbuto, fino a superare la tacca dello zero. 
 
-\begin{figure}[htbp]
-    \centering
-    \includegraphics[width=0.45\textwidth]{figures/versamento di NaOH nella buretta tramite imbuto.png}
-    \caption{Fase di riempimento della buretta con la soluzione titolante di NaOH tramite imbuto, dopo la procedura di avvinamento.}
-    \label{fig:riempimento-buretta}
-\end{figure}
-
 È stato poi brevemente aperto il rubinetto per far defluire una piccola quantità di liquido: questa manovra è stata necessaria per eliminare eventuali bolle d'aria rimaste nella punta della buretta, garantendo che l'intero volume successivamente misurato sia effettivamente di liquido e non di aria (il che causerebbe un errore sistematico per eccesso nella lettura). Una volta verificata l'assenza di bolle, è stato annotato il volume iniziale esatto del menisco ($V_{b,\text{iniziale}}$, il volume iniziale della base), che non necessariamente coincideva con lo zero della scala.
 
-\begin{figure}[htbp]
+\begin{figure}[H]
     \centering
-    \includegraphics[width=0.45\textwidth]{figures/manipolazione del rubinetto e punto di inizio della titolazione.png}
-    \caption{Manipolazione del rubinetto della buretta per la lettura del volume iniziale del menisco, con la beuta posizionata sul piedistallo.}
-    \label{fig:rubinetto-inizio}
+    \begin{minipage}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{figures/versamento di NaOH nella buretta tramite imbuto.png}
+        \caption{Fase di riempimento della buretta con la soluzione titolante di NaOH tramite imbuto, dopo la procedura di avvinamento.}
+        \label{fig:riempimento-buretta}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{figures/manipolazione del rubinetto e punto di inizio della titolazione.png}
+        \caption{Manipolazione del rubinetto della buretta per la lettura del volume iniziale del menisco, con la beuta posizionata sul piedistallo.}
+        \label{fig:rubinetto-inizio}
+    \end{minipage}
 \end{figure}
 
 È stato dunque prelevato un volume di 10,0~mL della soluzione incognita di HCl. A tal fine, è stata impiegata una pipetta graduata da 10~mL accoppiata a una propipetta in gomma. Il funzionamento di quest'ultima si basa su tre valvole: la valvola "A", premuta per svuotare la camera d'aria della propipetta prima dell'uso; la valvola "S", premuta per generare una depressione che aspira il liquido nella pipetta fino a superare la tacca indicante il volume desiderato; e la valvola "E", premuta poi per erogare il liquido. Una volta prelevato il volume obiettivo e raggiunto il menisco sulla tacca dei 10,0~mL, la soluzione è stata trasferita in una beuta da 150~mL. Alla soluzione di analita sono state quindi aggiunte due gocce di indicatore fenolftaleina, che in ambiente acido è rimasto incolore (v. Aspetti teorici).
 
-\begin{figure}[htbp]
-    \centering
-    \includegraphics[width=0.45\textwidth]{figures/aggiunta di indicatore.png}
-    \caption{Aggiunta di due gocce di indicatore fenolftaleina alla soluzione di HCl nella beuta: la soluzione rimane incolore in ambiente acido.}
-    \label{fig:aggiunta-indicatore}
-\end{figure}
-
 Dopo aver posizionato un foglio di carta sopra il piedistallo della buretta (operazione svolta per massimizzare il contrasto con la soluzione in analisi e facilitare così l'individuazione visiva del punto finale) vi è stata messa sopra la beuta. Si è quindi proceduto all'aggiunta del titolante: agendo sul rubinetto della buretta e agitando continuamente la beuta con movimenti circolari, la soluzione di NaOH è stata così aggiunta gradualmente. Inizialmente, l'aggiunta non ha comportato cambiamenti significativi, se non di volume; tuttavia, poco dopo, la comparsa di fugaci chiazze rosate che scomparivano all'agitazione ha indicato l'approssimarsi del punto di viraggio dell'indicatore. Il punto finale è stato identificato nel momento in cui l'intera soluzione ha assunto una colorazione rosa tenue, intensificatasi fino al viola e persistente nel tempo. A questo punto, l'erogazione è stata interrotta.
-
-\begin{figure}[htbp]
-    \centering
-    \includegraphics[width=0.45\textwidth]{figures/primi segni di viola.png}
-    \caption{Comparsa delle prime fugaci chiazze rosate nella beuta durante l'aggiunta del titolante, segnale dell'approssimarsi del punto di viraggio.}
-    \label{fig:primi-segni-viola}
-\end{figure}
 
 Infine, è stato letto e annotato il volume finale del menisco sulla buretta ($V_{b, \text{finale}}$).
 
-\begin{figure}[htbp]
+\begin{figure}[H]
     \centering
-    \includegraphics[width=0.45\textwidth]{figures/soluzione viola titolata sotto la buretta.jpg}
-    \caption{Soluzione nella beuta al punto finale della titolazione: la colorazione rosa tenue, intensificatasi fino al viola, persiste nel tempo indicando il completamento della reazione.}
-    \label{fig:soluzione-viola}
+    \begin{minipage}{0.30\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{figures/aggiunta di indicatore.png}
+        \caption{Aggiunta di due gocce di indicatore fenolftaleina alla soluzione di HCl nella beuta: la soluzione rimane incolore in ambiente acido.}
+        \label{fig:aggiunta-indicatore}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.30\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{figures/primi segni di viola.png}
+        \caption{Comparsa delle prime fugaci chiazze rosate nella beuta durante l'aggiunta del titolante, segnale dell'approssimarsi del punto di viraggio.}
+        \label{fig:primi-segni-viola}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.30\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{figures/soluzione viola titolata sotto la buretta.jpg}
+        \caption{Soluzione nella beuta al punto finale della titolazione: la colorazione rosa tenue, intensificatasi fino al viola, persiste nel tempo indicando il completamento della reazione.}
+        \label{fig:soluzione-viola}
+    \end{minipage}
 \end{figure}
 
 
@@ -401,13 +414,12 @@ A supporto dell'analisi sperimentale, come preannunciato nella sezione degli Asp
 \label{tab:simulazione}
 \end{table}
 
-\begin{figure}[htbp]
+\begin{figure}[H]
     \centering
-    \includegraphics[width=1\textwidth]{figures/grafico curva di titolazione simulato.png}
-    \caption{Curva di titolazione teorica generata con il freeware CurTiPot: pH in funzione del volume di NaOH aggiunto. Si noti la maggiore densità di punti campionati in prossimità del punto di equivalenza ($V = 13{,}7$~mL, pH 7) per una risoluzione ottimale del flesso centrale. Il gradiente di colore viola rappresenta l'intervallo di viraggio della fenolftaleina (pH 8,2--10,0).}
+    \includegraphics[width=0.8\textwidth]{figures/grafico curva di titolazione simulato.png}
+    \caption{Curva di titolazione realizzata con LibreOffice Calc sulla base dei dati generati con il freeware CurTiPot: pH in funzione del volume di NaOH aggiunto. Il gradiente di colore viola rappresenta l'intervallo di viraggio della fenolftaleina (pH 8,2--10,0).}
     \label{fig:curva-titolazione}
 \end{figure}
-
 
 
 \section{Conclusioni}
